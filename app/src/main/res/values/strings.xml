@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Focus</string>
+    <string name="accessibility_service_description">Enforces application blocking, time limits, active focus schedules, and toggles grayscale mode when you open stimulating applications.</string>
+</resources>
